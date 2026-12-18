@@ -1,7 +1,28 @@
-import type { FormData } from "../features/inspecaoMedica/inspecaoMedica.types";
 import { Page, Text, View, Document, StyleSheet } from "@react-pdf/renderer";
 
-// Você pode exportar a interface do seu arquivo principal para evitar duplicá-la
+// Preserved only for the historical PDF regression fixtures.
+interface FormData {
+  nome: string;
+  matricula: string;
+  cpf: string;
+  admissao: string;
+  regime: string;
+  data: string;
+  sexo: string;
+  estadoCivil: string;
+  cargo: string;
+  funcao: string;
+  endereco: string;
+  numeroCasa: string;
+  complemento: string;
+  bairro: string;
+  contato: string;
+  emailServidor: string;
+  funcaoConfianca: "sim" | "nao";
+  dataSaida: string;
+  dataRetorno: string;
+  dataAssinaturaServidor: string;
+}
 
 const styles = StyleSheet.create({
   page: { fontFamily: "Helvetica", fontSize: 10, padding: 20, lineHeight: 1.4 },

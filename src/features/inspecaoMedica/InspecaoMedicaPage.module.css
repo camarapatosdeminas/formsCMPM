@@ -1,0 +1,122 @@
+.surface {
+  max-width: 900px;
+  margin-inline: auto;
+}
+.header {
+  padding: 1.5rem;
+  background: #e9eff4;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+.header h1 {
+  margin: 0.5rem 0;
+}
+.blank,
+.actions a {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  background: #fff;
+  border: 1px solid #34516a;
+  border-radius: 8px;
+  color: #123b5d;
+  font-weight: 700;
+}
+.section {
+  border: 1px solid #b6c5d0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-block: 1rem;
+}
+.section h2 {
+  background: #e1e7ec;
+  margin: -1.25rem -1.25rem 1rem;
+  padding: 0.75rem 1.25rem;
+  font-size: 1.1rem;
+}
+.section h3 {
+  margin-top: 1.5rem;
+  border-bottom: 1px solid #b6c5d0;
+  padding-bottom: 0.4rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1rem;
+  margin-block: 0.75rem;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.choice {
+  border: 1px solid #b6c5d0;
+  border-radius: 8px;
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+}
+.choice legend {
+  font-weight: 700;
+  padding-inline: 0.25rem;
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+.options label,
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.check {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.notice {
+  background: #f5f2e6;
+  padding: 0.75rem;
+  border-left: 4px solid #9b7d34;
+}
+.signature {
+  margin: 1rem 0 0.25rem;
+  overflow-wrap: anywhere;
+}
+.conclusion > div {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #d1dbe2;
+}
+.actions {
+  padding: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.actions button {
+  padding: 0.8rem 1.2rem;
+  background: #123b5d;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.actions button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+@media (max-width: 640px) {
+  .grid,
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .section {
+    padding: 1rem;
+  }
+  .section h2 {
+    margin: -1rem -1rem 1rem;
+    padding: 0.75rem 1rem;
+  }
+}

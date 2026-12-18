@@ -191,8 +191,8 @@ export const allForms: FormDefinition[] = [
   {
     id: "inspecaoMedica",
     path: "/inspecao-medica",
-    name: "Inspeção médica",
-    description: "Preencha o formulário de inspeção médica municipal.",
+    name: "Relátorio de Inspeção Médica (GESAT)",
+    description: "Preencha o relatório GESAT ou baixe o PDF vazio e editável.",
     category: "Solicitações",
     icon: FiHeart,
     terms: "saúde gesat afastamento licença",
