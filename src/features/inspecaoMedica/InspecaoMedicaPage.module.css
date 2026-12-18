@@ -81,6 +81,7 @@
 }
 .signature {
   margin: 1rem 0 0.25rem;
+  overflow-wrap: anywhere;
 }
 .conclusion > div {
   padding: 0.75rem 0;
