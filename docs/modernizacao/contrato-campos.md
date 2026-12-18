@@ -1150,6 +1150,14 @@ handleGerarPdfClick = () => {
 };
 ```
 
+### Atualização GESAT 003 recebida em 18/12/2026
+
+O inventário acima descreve a versão inicial e permanece como referência histórica. O novo documento de referência é o PDF interativo de duas páginas `public/pdf/GESAT-003-relatorio-inspecao-medica.pdf`, copiado sem alteração do arquivo fornecido pelo usuário (SHA-256 igual). O PDF preenchido parte desse arquivo, mantém seus campos AcroForm e preenche somente os valores informados. O download vazio entrega a cópia original.
+
+Todos os controles do novo formulário são opcionais. A tela segue a ordem e as seções das páginas 1 e 2. A correspondência atual com os campos AcroForm está em `src/features/inspecaoMedica/fillGesatPdf.ts`: identificação e vínculo, endereço e contato, férias e período, descrição da chefia, motivo e situação da GESAT, dados do paciente, anamnese, exames, diagnóstico, CID 10, conclusão e data da avaliação. Datas da tela são repartidas nos campos de dia, mês e ano do PDF, sem conversão de fuso. As caixas e opções do PDF são mantidas. As três áreas de assinatura/carimbo aparecem na tela e permanecem em branco no documento para assinatura posterior; o PDF de origem não contém campos AcroForm nessas áreas.
+
+Os controles novos de `localTrabalho` e `secretaria` substituem a antiga lotação, que não consta no documento recebido. Os campos antes bloqueados da avaliação médica agora são editáveis. A tela não cria regra de obrigatoriedade nova. O PDF antigo em `src/pdf/RelatorioInspecaoMedicaPdf.tsx` permanece apenas para as fixtures históricas de regressão e não é usado no fluxo atual.
+
 ## /cartao-ponto
 
 Página: `src/pages/CartaoPonto/FormularioCartaoPonto.tsx`. PDF: `src/pdf/CartaoPontoPdfDocument.tsx`. Download: `cartao_ponto_${formData.nome.replace(/\s+/g, "_")}.pdf`.
