@@ -1,47 +1,56 @@
 export interface FormData {
   nome: string;
-  endereco: string;
-  data: string;
-  numeroCasa: string;
-  funcao: string;
   matricula: string;
-  lotacao: string;
-  emailServidor: string;
+  cpf: string;
   admissao: string;
+  regime: string;
+  nascimento: string;
   sexo: string;
   estadoCivil: string;
-  regime: string;
-  cpf: string;
   cargo: string;
-  // localTrabalho: string;
+  funcao: string;
+  localTrabalho: string;
+  secretaria: string;
+  endereco: string;
+  numero: string;
   bairro: string;
   complemento: string;
-  dataSaida: string;
-  dataRetorno: string;
-  dataAssinaturaServidor: string;
-  dataAssinaturaChefe: string;
-  dataAfastamento: string;
+  contato: string;
+  email: string;
+  ferias: "" | "sim" | "nao";
+  feriasInicio: string;
+  feriasFim: string;
+  dataServidor: string;
   descricaoFuncoes: string;
-  ramal: string;
-  funcaoConfianca: "sim" | "nao";
-  funcaoGESAT:
-    | "Admissional"
-    | "Demissional"
-    | "Periódico"
-    | "Retorno ao Trabalho"
-    | "Readaptacao / Restricao Medica"
-    | "Licenca por Acidente de Trabalho"
-    | "Licenca para Tratamento de Saude"
-    | "Outros";
-  outrosFuncaoGESAT: string;
-  funcaoAfastamento: "Sim";
-  afastadoConsecutivamente: "Sim" | "Não";
-  afastadoReadaptado: "Sim" | "Não";
-  dataAfastamentoReadaptado: string;
+  dataChefia: string;
+  motivoGesat: string;
+  outroMotivo: string;
+  afastado: "" | "sim" | "nao";
+  afastadoDesde: string;
+  readaptado: "" | "sim" | "nao";
+  readaptadoDesde: string;
+  nomePaciente: string;
   anamnese: string;
   exames: string;
   diagnostico: string;
   cid: string;
-  nomePaciente: string;
-  contato: string;
+  periodoSolicitado: boolean;
+  periodoDias: string;
+  periodoInicio: string;
+  licencaConcedida: boolean;
+  licencaDias: string;
+  licencaInicio: string;
+  licencaFim: string;
+  licencaNegada: boolean;
+  motivoNegacao: string;
+  encaminhar: boolean;
+  destino: string;
+  outroDestino: string;
+  inapto: boolean;
+  inaptoFuncao: string;
+  apto: boolean;
+  aptoFuncao: string;
+  outros: boolean;
+  outrosTexto: string;
+  dataAvaliacao: string;
 }
